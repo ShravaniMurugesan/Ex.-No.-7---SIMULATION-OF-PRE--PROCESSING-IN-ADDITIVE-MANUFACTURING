@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
-### DATE: 
+### DATE: 07-12-2026
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
@@ -44,9 +44,20 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
+<img width="1907" height="926" alt="image" src="https://github.com/user-attachments/assets/2d90e683-783a-499b-8b1d-356ba548cfe0" />
 
-### Name:
-### Register Number:
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/02376dee-e193-4630-878f-ba795c1bab21" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/67e7319d-6a99-417c-ac35-4fd3e8a20792" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/46edb66d-91a1-4ffa-bc41-2f776b0535ee" />
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/e478c941-48ec-4fd1-a4f1-c2ae1305c73a" />
+
+<img width="1915" height="923" alt="image" src="https://github.com/user-attachments/assets/58d383e6-bb83-403d-8f58-fcc47432816c" />
+
+### Name: SHRAVANI M
+### Register Number: 212224230263
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
